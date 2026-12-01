@@ -61,5 +61,6 @@ about:
 
 extra:
   recipe-maintainers:
+    - redeboer
     - chrisburr
     - jonas-eschle
